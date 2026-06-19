@@ -1,0 +1,56 @@
+# Ilha Isometrica - mapa principal
+# Formato:
+# size <linhas> <colunas>
+# tile_size <largura> <altura>
+# tile <id> <nome> <indice_atlas> <flags...>
+# flags aceitas: walkable, blocked, danger, goal, swap=<id>
+# player <linha> <coluna>
+# item <tipo> <linha> <coluna>
+# object <tipo> <linha> <coluna>
+# goal <linha> <coluna>
+# map ... endmap
+
+size 15 15
+tile_size 64 32
+
+tile 0 grass 0 walkable
+tile 1 water 1 blocked
+tile 2 lava 2 walkable danger
+tile 3 rune 3 walkable swap=4
+tile 4 flower 4 walkable
+tile 5 rock 5 blocked
+tile 6 portal 6 walkable goal
+
+player 1 1
+goal 13 13
+
+item crystal 2 3
+item crystal 4 10
+item crystal 7 7
+item crystal 10 4
+item crystal 12 11
+
+object tree 2 6
+object tree 3 12
+object tree 6 2
+object tree 8 10
+object tree 11 6
+object tree 12 2
+
+map
+1 1 1 1 1 1 1 1 1 1 1 1 1 1 1
+1 0 0 0 0 0 0 0 0 0 0 0 0 0 1
+1 0 0 0 5 5 0 0 0 0 0 2 0 0 1
+1 0 5 0 0 0 0 5 0 0 0 0 0 0 1
+1 0 5 0 0 3 0 5 0 0 0 0 5 0 1
+1 0 0 0 0 0 0 5 0 5 5 0 5 0 1
+1 0 0 5 5 5 0 0 0 0 0 0 0 0 1
+1 0 0 0 0 0 0 0 2 0 5 5 0 0 1
+1 0 5 5 0 5 5 0 0 0 0 0 0 0 1
+1 0 0 0 0 0 5 0 5 5 5 0 5 0 1
+1 0 0 0 0 0 5 0 0 0 0 0 5 0 1
+1 0 5 0 5 0 0 0 2 0 5 0 0 0 1
+1 0 0 0 5 5 5 0 0 0 5 0 0 0 1
+1 0 0 0 0 0 0 0 0 0 0 0 0 6 1
+1 1 1 1 1 1 1 1 1 1 1 1 1 1 1
+endmap
